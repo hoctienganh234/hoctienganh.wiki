@@ -1,4 +1,4 @@
-Bốn kĩ năng: nghe, nói, đọc, viết có vai trò quan trọng như nhau trong việc học tiếng Anh. Vậy làm thế nào để học tốt cả bốn kĩ năng trên? Chúng tôi sẽ giới thiệu đến các bạn [URL=http://aroma.vn/phuong-phap-hoc-tieng-anh/]phuong phap hoc tieng anh[/URL] dành cho cả bốn kĩ năng.
+Bốn kĩ năng: nghe, nói, đọc, viết có vai trò quan trọng như nhau trong việc học tiếng Anh. Vậy làm thế nào để học tốt cả bốn kĩ năng trên? Chúng tôi sẽ giới thiệu đến các bạn <a href=http://aroma.vn/phuong-phap-hoc-tieng-anh/>phuong phap hoc tieng anh</a> dành cho cả bốn kĩ năng.
  
 Trong tiếng Anh, để nói tốt thì bạn phải nghe tốt. Tương tự để viết tốt thì bạn cũng cần phải đọc nhiều và đọc tốt. Nói cách khác kĩ năng nghe và đọc chính là cơ sở, là kiến thức đầu vào của hai kĩ năng còn lại. Muốn nói và viết tốt thì cần nghe và đọc tốt trước tiên.
  
@@ -12,7 +12,7 @@ Bạn nên chọn những giáo trình, những tài liệu đọc phù hợp. N
  
 Cuối cùng là kĩ năng nói, bạn đừng ngại nói sai mà quan trọng là biết sai để sửa. Học nói cùng một ai đó sẽ giúp bạn khắc phục được những lỗi sai. Hoặc bạn có thể ghi âm chính giọng nói và đoạn thoại của mình và nghe lại để tự phát hiện lỗi. Sau đó nói lại và tiếp tục ghi âm. Làm như thế cho đến khi nào bạn không còn lỗi ở từ đó mới thôi.
  
-Đây là những [URL=http://tagiaotiep.blogspot.com/2014/11/lua-chon-phuong-phap-hoc-tieng-anh.html]phương pháp học tiếng anh[/URL] cho từng kĩ năng. Chúng tôi tin chắc rằng bạn sẽ bất ngờ với khả năng tiếng Anh của mình sau một thời gian ngắn nếu học theo những phương pháp trên. Chúc các bạn thành công!  
+Đây là những <a href=http://tagiaotiep.blogspot.com/2014/11/lua-chon-phuong-phap-hoc-tieng-anh.html>phương pháp học tiếng anh</a> cho từng kĩ năng. Chúng tôi tin chắc rằng bạn sẽ bất ngờ với khả năng tiếng Anh của mình sau một thời gian ngắn nếu học theo những phương pháp trên. Chúc các bạn thành công!  
 Tìm hiểu thêm:
  
-[URL=http://hoc-ngoaingu.blogspot.com/2014/06/hoc-tieng-anh-o-dau-tot-nhat-tphcm.html]học tiếng anh ở đâu tốt nhất tphcm[/URL]
+<a href=http://hoc-ngoaingu.blogspot.com/2014/06/hoc-tieng-anh-o-dau-tot-nhat-tphcm.html>học tiếng anh ở đâu tốt nhất tphcm</a>
