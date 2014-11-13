@@ -1,0 +1,14 @@
+Ngôn ngữ là cấu nối giao tiếp. Bởi thế, mục đích đầu tiên và cơ bản nhất của người học tiếng anh đó là có thể sử dụng thành thạo tiếng anh trong giao tiếp hàng ngày, trong công việc...Nhu cầu to lớn và mạnh mẽ đó khiến cho [phuong phap hoc tieng anh giao tiep](http://anhvangiaotiep-chuyennghiep.blogspot.com/2014/11/kinh-nghiem-hoc-tieng-anh-giao-tiep.html) vẫn luôn là những chủ đề được tìm kiếm nhiều nhất của những người học tiếng anh.
+
+Tất cả mọi người đều cần học tiếng anh giao tiếp. Với những người đã có nền tảng từ vựng, ngữ pháp nhất định, việc học có vẻ đơn giản hơn nhiều vì họ chỉ cần áp dụng những kiến thức mình đã có vào những tình huống hàng ngày và luyện tập khả năng phản xạ ngôn ngữ của họ.
+
+Tuy nhiên, vấn đề với những người mất gốc tiếng anh không đơn giản như thế. Một phương pháp học giao tiếp bằng tiếng anh hiệu quả của họ luôn bắt đầu từ việc học những ngữ pháp, từ vựng căn bản. Rất nhiều người cho rằng khi học tiếng anh giao tiếp, người học nên vứt hết những cuốn sách ngữ pháp đi bởi nó sẽ cản trở việc luyện tập của chúng ta. Giao tiếp tiếng anh không quá chú trọng đến ngữ pháp như trong văn bản, thế nhưng, những kiến thức cơ bản như thì hiện tại đơn, quá khứ đơn...nhất định phải nắm được bởi vì một hành động đã diễn ra và đã chấm dứt khác hoàn toàn với hành động thường xuyên diễn ra, lặp đi lặp lại.
+
+Một mẹo rất hữu ích mà người học tiếng anh giao tiếp nên vận dụng đó là chia các hoàn cảnh giao tiếp thành những nhóm hoàn cảnh mang những nét đặc trưng riêng. Chính những nét đặc trưng ấy sẽ chi phối đến nhóm các từ ngữ, cấu trúc thường được sử dụng. Chẳng hạn ở nhà ga, bến tàu sẽ thường diễn ra các mẩu đối thoại về lịch trình tàu xe, cách thức mua vé...vì thế, khi học nhóm hoàn cảnh giao tiếp này, bạn cần nắm được cách thức hỏi lịch trình, cách hỏi mua vé, cách nói giờ...
+
+Cuối cùng và không kém phần quan trọng đó là việc thực hành thường xuyên và liên tục. Tiếng anh giao tiếp là một trong những nhánh linh hoạt nhất của ngôn ngữ anh, nó luôn biến đổi tùy thuộc vào tình huống giao tiếp. Chẳng hạn như ở nhà ga, bến tàu nhưng bạn có thể được hỏi về thời tiết, hoặc bộ phim đang trình chiếu, như vậy, nếu bạn chỉ học về lịch trình, cách mua vé, nói giờ...chắc chắn bạn sẽ bối rối trong trường hợp này. Việc luyện tập thường xuyên không chỉ giúp bạn có thể vận dụng được kiến thức mình học được mà còn giúp luyện tập phản xạ linh hoạt của bạn trong các tình huống bất ngờ để bạn có thể dễ dàng kiểm soát những tình huống khác nhau trong giao tiếp hàng ngày.
+
+Trên đây là những chia sẻ về [phương pháp học tiếng anh giao tiếp](http://tienganhvanphong.blogspot.com/2014/11/6-phuong-phap-cai-thien-tieng-anh-giao_12.html). Hi vọng thông qua nó, những người đang mong muốn có thể giao tiếp thành thạo bằng tiếng anh sẽ tìm ra hướng đi hiệu quả và phù hợp cho chính mình để nhanh chóng thành công trên quá trình chinh phục thứ ngôn ngữ toàn cầu này.
+
+Tìm hiểu thêm: khóa học tiếng anh giao tiếp tại tphcm
+ 
