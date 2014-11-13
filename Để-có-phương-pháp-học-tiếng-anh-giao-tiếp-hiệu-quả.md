@@ -10,5 +10,5 @@ Cuối cùng và không kém phần quan trọng đó là việc thực hành th
 
 Trên đây là những chia sẻ về [phương pháp học tiếng anh giao tiếp](http://tienganhvanphong.blogspot.com/2014/11/6-phuong-phap-cai-thien-tieng-anh-giao_12.html). Hi vọng thông qua nó, những người đang mong muốn có thể giao tiếp thành thạo bằng tiếng anh sẽ tìm ra hướng đi hiệu quả và phù hợp cho chính mình để nhanh chóng thành công trên quá trình chinh phục thứ ngôn ngữ toàn cầu này.
 
-Tìm hiểu thêm: khóa học tiếng anh giao tiếp tại tphcm
+Tìm hiểu thêm: [khóa học tiếng anh giao tiếp tại tphcm](aroma.vn/khoa-hoc-tieng-anh-giao-tiep-tai-tp-hcm/)
  
