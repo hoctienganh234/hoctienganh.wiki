@@ -1,4 +1,4 @@
-Tiếng anh chuyên ngành tài chính luôn đem đến nhiều điều thú vị cho người học. Đây là lĩnh vực mà rất nhiều người yêu thích. Tuy nhiên để sử dụng tiếng anh chuyên ngành tài chính thì điều quan trọng là chúng ta phải học và trau dồi chúng.
+[Tiếng anh chuyên ngành tài chính](http://aroma.vn/tieng-anh-chuyen-nganh-tai-chinh/) luôn đem đến nhiều điều thú vị cho người học. Đây là lĩnh vực mà rất nhiều người yêu thích. Tuy nhiên để sử dụng tiếng anh chuyên ngành tài chính thì điều quan trọng là chúng ta phải học và trau dồi chúng.
 
 Để học tiếng anh chuyên ngành tài chính không khó nếu như mỗi người có sự quyết tâm và ý chí để vượt qua những khó khăn, thử thách. Bài viết dưới đây sẽ chia sẻ một số bí quyết học tiếng anh chuyên ngành tài chính cũng như một số thuật ngữ trong chuyên ngành này.
 
@@ -34,7 +34,7 @@ Gross revenue : Doanh thu tổng
 
 Income from financial activities: Thu nhập hoạt động tài chính
 
-Như vậy để sử dụng thành thạo tiếng anh tài chính thì vấn đề quan trọng và cần thiết là bạn phải thường xuyên học tập và trau dồi tiếng anh mỗi ngày
+Như vậy để sử dụng thành thạo [tiếng anh tài chính](http://tienganh-nguoidilam.blogspot.com/2014/07/cac-chu-de-trong-tieng-anh-nganh-tai.html) thì vấn đề quan trọng và cần thiết là bạn phải thường xuyên học tập và trau dồi tiếng anh mỗi ngày
 
 Tham khảo thêm:
 [Phương pháp học tiếng anh](http://aroma.vn/phuong-phap-hoc-tieng-anh/)
