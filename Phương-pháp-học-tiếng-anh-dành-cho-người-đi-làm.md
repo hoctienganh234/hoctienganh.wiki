@@ -1,0 +1,15 @@
+Tiếng anh đang dần trở thành thứ ngôn ngữ quan trọng trong công việc, chính vì vậy nhu cầu [học tiếng anh cho người đi làm](http://aroma.vn/tieng-anh-cho-nguoi-di-lam/) ngày càng cao. Tuy nhiên không phải ai cũng biết cách học tiếng anh giao tiếp phù hợp với bản thân mình.
+ 
+1.      Ngữ pháp quan trọng nhưng không phải là tất cả.
+Nhiều người vẫn còn mắc sai làm khi nghĩ ràng học tiếng anh là phải tìm hiểu thật sâu về mặt ngữ pháp. Tất nhiên ngữ pháp là quan trọng nhưng người học cần phải biết chọn lựa, để giao tiếp và luyện các kĩ năng khác thì bạn chỉ cần học ngữ pháp cơ bản là đủ. Một ngôn ngữ sẽ trở thành ngôn ngữ câm nếu như bạn chỉ biết về ngữ pháp mà không thể giao tiếp bằng ngôn ngữ ấy.
+ 
+2.      Học cách giao tiếp.
+Để thành công trong môi trường làm việc thì cách hoc tieng anh danh cho nguoi di lam đó là học cách giao tiếp đúng và chuyên nghiệp. Trong môi trường văn phòng đôi khi giao tiếp tiếng anh không chỉ là những trường hợp giao tiếp dành cho bạn bè, đồng nghiệp, đối tác; mà cách giao tiếp tiếng anh còn trở thành thương hiệu của mỗi người. Ngoài việc giao tiếp thành thạo, nói trôi chảy thì bạn cần phải học cách giao tiếp đúng chừng mực, hoàn cảnh. Cách giao tiếp ứng xử linh hoạt trong mọi hoàn cảnh, trường hợp chắc chắn đồng nghiệp của bạn sẽ phải ghen tỵ với bạn đó.
+ 
+3.      Tìm một người hướng dẫn.
+Với những bạn quá bận rộn hay là người mới bắt đầu học tiếng anh, bạn không biết phải bắt đầu học tiếng anh từ đâu và học như thế nào thì việc tìm cho mình một người hướng dẫn hay một trung tâm tiếng anh phù hợp sẽ là ý tưởng hay dành cho bạn. Hiện nay các trung tâm tiếng anh đang mọc lên như nấm, chính vì vậy mà việc tìm một trung tâm [tiếng anh cho người đi làm](http://hoc-ngoaingu.blogspot.com/2014/06/bi-quyet-chon-trung-tam-tieng-anh-cho-nguoi-di-lam.html) để theo học không phải là một điều khó. Tuy nhiên bạn cần xin tư vấn của bạn bè, thầy cô hay tự trải nghiệm bằng những buổi học thử để xem bản thân có phù hợp với cách dạy của trung tâm này hay không.
+ 
+4.      Kiên trì là điều kiện cần.
+Học tiếng anh không phải là khó, tuy nhiên việc theo đuổi được thì lại cần một quá trình dài để đạt được mục tiêu. Điều này chính là nguyên nhân khiến nhiều bạn học giữa chừng bỏ dở vì không có đủ kiên nhẫn. Hãy đặt ra từng mục tiêu nhỏ theo từng giai đoạn và kiên trì theo đuổi. Việc đặt ra mục tiêu nhỏ theo từng giai đoạn sẽ giúp các bạn không bị chán nản và có thêm động lực để theo đuổi con đường học tiếng anh.
+ Tham khảo thêm:
+[Tiếng anh giao tiếp thông dụng](http://aroma-tienganhgiaotiep.blogspot.com/2014/09/hoc-tieng-anh-giao-tiep-o-trung-tam-nao.html)
