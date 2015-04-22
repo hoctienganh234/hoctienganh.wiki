@@ -1,0 +1,15 @@
+Vai trò của tiếng anh ngày càng quan trọng, đặc biệt là trong môi trường làm việc văn phòng như hiện nay. Để thuyết phục được đối tác nước ngoài đầu tư, hay đàm phán thì bạn cần phải giỏi **[tiếng anh văn phòng](http://ebooks.edu.vn/tieng-anh/cac-mau-cau-tieng-anh-van-phong.html)**.
+
+Tiếng anh văn phòng không khó nhưng làm cách nào để bạn có thể chinh phục và sử dụng nó một cách thành thạo thì không phải là điều đơn giản. Aroma xin chia sẻ với bạn cách học tiếng anh văn phòng hay cho bạn:
+Học tiếng anh văn phòng theo tình huống.
+Đây là cách dễ nhất mà lại không mất thời gian nhiều. đơn giản là bạn chỉ cần học theo những tình huống giao tiếp công sở mẫu như: tình huống giao tiếp giữa sếp và nhân viên, giữa nhân viên với nhau và cả với khách hàng. Một điều mà bạn cần lưu ý đó là không phải lúc nào giao tiếp trong thực tế cũng giống như tình huống mẫu. Quan trọng là bạn phải nắm vững mẫu câu giao tiếp và biết cách biến hóa linh hoạt trong thực tế. Hãy bắt đầu học tiếng anh bằng việc quan sát và nghe các tình huống tiếng anh, nhắc lại rồi luyện tập lại cho đến khi thành thạo. Cuối cùng, hãy ghi ra những câu mẫu để có thể áp dụng trong những tình huống khác.
+Luyện tập là bí quyết vàng.
+Học đi đôi với hành luôn là phương pháp hữu hiệu nhất trong việc học [tieng anh giao tiep van phong](http://tienganhvanphong.blogspot.com/2014/07/de-hoc-tieng-anh-giao-tiep-van-phong-hieu-qua.html). Sau khi học bạn nên sử dụng ngay trong thực tế. Đó là cách ghi nhớ từ vựng và cách sử dụng các mẫu câu giao tiếp nhanh và hiệu quả nhất. Đặc biệt là trong môi trường làm việc nước ngoài thì việc học và ứng dụng tiếng anh trong thực tế là điều cần thiết và cách này sẽ giúp bạn cải thiện trình độ tiếng anh nhanh nhất có thể.
+Ôn tập lại thường xuyên là điều không thể thiếu.
+Tiếng anh có rất nhiều mẫu câu và từ vựng phong phú chính vì vậy mà đôi lúc bạn sẽ không thể nhớ được hết và sẽ quên rất nhanh nếu như bạn học và cố nhớ quá nhiều. Cách đơn giản dành cho bạn đó là bạn hãy thường xuyên ôn tập lại từ vựng, mẫu câu mình đã học được và hãy sử dụng nó thường xuyên nhất nếu có thể. Hãy nhớ điều này nhé!
+Tìm người hướng dẫn.
+Nếu bạn không thể tìm được phương pháp học phù hợp với mình hay bạn thấy việc học tiếng anh một mình quá khó khăn thì việc tìm một người hướng dẫn hay theo học một khóa tiếng anh tại trung tâm tiếng anh là sự lựa chọn dành cho bạn. Nếu bạn quan tâm thì trung tâm tiếng anh Aroma đang mở lớp học tiếng anh văn phòng dành cho người đi làm. Với phương pháp đào tạo chuyên nghiệp chắc chắn Aroma sẽ mang lại cho bạn sự khác biệt
+
+
+Nội dung khác liên quan:
+[Dịch tiếng anh chuyên ngành](http://aroma.vn/tieng-anh-chuyen-nganh/)
