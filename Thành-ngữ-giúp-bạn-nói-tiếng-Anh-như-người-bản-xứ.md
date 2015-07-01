@@ -1,6 +1,6 @@
 Thành ngữ giúp bạn nói tiếng Anh như người bản xứ
 
-Khi đăng ký học tiếng anh tại một [http://aroma.vn/trung-tam-tieng-anh-giao-tiep/](trung tâm học tiếng anh tốt), bất kì, ai cũng muốn nói được tiếng Anh như người bản xứ. Tuy nhiên việc học từ vựng, ngữ pháp đơn thuần vẫn không giúp bạn đạt được điều đó một cách trọn vẹn mà còn cần nhiều hơn thế nữa.
+Khi đăng ký học tiếng anh tại một [trung tâm học tốt tiếng anh](http://aroma.vn/trung-tam-tieng-anh-giao-tiep/), bất kì, ai cũng muốn nói được tiếng Anh như người bản xứ. Tuy nhiên việc học từ vựng, ngữ pháp đơn thuần vẫn không giúp bạn đạt được điều đó một cách trọn vẹn mà còn cần nhiều hơn thế nữa.
  
 Trong các trung tam ngoai ngu tphcm, các bạn học viên được hướng dẫn nhiều về từ vựng, ngữ pháp, các tình huống giao tiếp. Nhưng thật ra, trong giao tiếp tiếng Anh hằng ngày, người bản xứ còn sử dụng một số thành ngữ, tiếng lóng. Việc biết thêm những thành ngữ này sẽ giúp việc giao tiếp của bạn tự nhiên hơn. Sau đây là phần tiếp theo trong chuỗi bài những thành ngữ thông dụng của người nước ngoài.
 
@@ -27,7 +27,7 @@ Về cơ bản, bạn chẳng thể nào “blow off stream” được (stream 
 VD : “Why is Nick so angry and where did he go?”
 “He had a fight with his brother, so he went for a run to blow off his steam.”
 
-Với người bản xứ, việc sử dụng các thành ngữ khi giao tiếp gần như là một phản xạ theo thói quen. Vậy nên, khi chọn một trung tam ngoai ngu tphcm để [http://aroma.vn/hoc-tieng-anh-giao-tiep-hang-ngay-tai-aroma/](Những câu tiếng anh giao tiếp thông dụng), hãy tìm hiểu trước họ có những bài học về các thành ngữ phổ biến không nhé!
+Với người bản xứ, việc sử dụng các thành ngữ khi giao tiếp gần như là một phản xạ theo thói quen. Vậy nên, khi chọn một trung tam ngoai ngu tphcm để [học những câu giao tiêp thông dụng](http://aroma.vn/hoc-tieng-anh-giao-tiep-hang-ngay-tai-aroma/), hãy tìm hiểu trước họ có những bài học về các thành ngữ phổ biến không nhé!
 
 Tham khảo them:
->> [http://aroma.vn/hoc-anh-van-giao-tiep-o-dau-tot-nhat/](Học anh văn giao tiếp ở đâu)
+>>[Học anh văn giao tiếp ở đâu](http://aroma.vn/hoc-anh-van-giao-tiep-o-dau-tot-nhat/)
