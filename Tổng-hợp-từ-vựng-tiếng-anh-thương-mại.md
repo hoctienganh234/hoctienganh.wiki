@@ -2,8 +2,11 @@ Tổng hợp từ vựng tiếng anh thương mại
 
 Như các bạn đã biết, đối với công việc, tiếng anh thương mại đặc biệt quan trọng nhất là trong giao tiếp và dịch thuật. Tuy nhiên, việc học tiếng anh liên quan đến thương mại lại không hề đơn giản, nó đòi hỏi người học phải có qúa trình học kiên nhẫn. Muốn giao tiếp tiếng anh tốt bạn cần phải có vốn từ vựng phong phú. 
 >> [Mẫu câu tiếng anh giao tiếp văn phòng](http://aroma.vn/tieng-anh-van-phong/)
+
 >> [Download các bài luyện nghe tiếng anh hàng ngày](http://aroma.vn/luyen-nghe-tieng-anh-bai-nghe-tieng-anh/)
+
  Và để hỗ trợ cho các bạn đi làm trong quá trình học tiếng anh, hôm nay Aroma sẽ giới thiệu bài viết với chủ đề[từ vựng tiếng anh thương mại](http://aroma.vn/tieng-anh-thuong-mai/).
+
 1, Thuế tem :  Stamp duty
 2, Tăng trưởng ở nức ổn định, tăng trưởng đều : Steady-state growth. 
 3, Vốn rủi ro : Risk capital
