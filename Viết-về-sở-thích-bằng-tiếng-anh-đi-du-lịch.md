@@ -1,0 +1,8 @@
+Hẳn trong chúng ta có rất nhiều bạn có sở thích đi du lịch có đúng không? Đi du lịch là một trong những cách làm mới mình vô cùng hiệu quả. Không những giúp xả stress mà còn giúp chúng ta bổ sung được những kiến thức và kinh nghiệm mới sau mỗi chuyến đi. Vậy có bạn nào đã biết cách kể lại chuyến du lịch mà mình trải qua bằng tiếng anh chưa? Bài viết này sẽ giúp các bạn trình bày [sở thích bằng tiếng anh](http://ebooks.edu.vn/category/so-thich-tieng-anh).
+
+>> [Viết về sở thích chơi ghita bằng tiếng anh](http://ebooks.edu.vn/hoc-tieng-anh-qua-bai-hat/viet-ve-so-thich-choi-ghi-ta-bang-tieng-anh.html)
+How are you? I was very happy when I got a letter from you. I am really happy that you spent a wonderful summer holiday in Sa Pa.  And now, I would like to tell you about my summer holiday. Last summer I visited Cua Lo beach with my parents. We went there by car. We stayed in Binh Minh hotel for a week.
+
+In Cua Lo, we visited a lot of interesting places: Hon Ngu island, Nguyen Su Hoi temple. But the most exciting for me was visiting Hon Ngu island. It  was fantastic and romantic.. Food in Cua Lo is extremely delicious. I especially felt excited with the courses from seafood such as "cua rang me, chao ngao or mam ruoc"
+
+Cua Lo's people are very friendly and warm. So, my parents and I felt happy very comfortable like at home. Well, I told you everything about my holiday. Trang, what places do you want to visit on your next holiday? Why?
