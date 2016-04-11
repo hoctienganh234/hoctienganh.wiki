@@ -1,4 +1,4 @@
-Nhu cầu giao tiếp tiếng anh ngày càng tăng, đặc biệt đối với những người đi làm thì việc tìm một [lớp học tiếng anh giao tiếp](aroma.vn/lop-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam/) là điều khó khăn, phải vừa đảm bảo chất lượng tốt phù hợp với quỹ thời gian eo hẹp của người đi làm.
+Nhu cầu giao tiếp tiếng anh ngày càng tăng, đặc biệt đối với những người đi làm thì việc tìm một [lớp học tiếng anh giao tiếp](http://aroma.vn/lop-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam/) là điều khó khăn, phải vừa đảm bảo chất lượng tốt phù hợp với quỹ thời gian eo hẹp của người đi làm.
 
 >> [học tiếng anh cơ bản](http://aroma.vn/hoc-tieng-anh-giao-tiep-co-ban-tai-aroma/)
 
