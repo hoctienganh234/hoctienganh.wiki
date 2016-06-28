@@ -1,6 +1,6 @@
 Hiện nay, trong việc kinh doanh với các đối tác người nước ngoài khả năng giao tiếp tiếng anh là điều quan trọng cần phải có . Chính vì thế [tiếng anh thương mại giao tiếp](http://aroma.vn/tieng-anh-thuong-mai/) rất cần thiết đối với ai mong muốn phát triển công việc kinh doanh, hợp tác với các khách hàng nước ngoài. Để làm được điều đó, chúng ta hãy cùng nhau học một số câu nói tiếng anh trong thương mại nhé:
 
->> [lớp học tiếng anh giao tiếp](aroma.vn/lop-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam/)
+>> [lớp học tiếng anh giao tiếp](http://aroma.vn/lop-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam/)
 
 >> [tieng anh chuyen nganh co khi](http://aroma.vn/tieng-anh-chuyen-nganh-co-khi/)
 
