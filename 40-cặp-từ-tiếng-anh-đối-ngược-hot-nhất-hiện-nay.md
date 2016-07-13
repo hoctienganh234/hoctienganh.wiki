@@ -28,7 +28,7 @@ Học 40 cặp từ đối ngược với lớp học tiếng anh cơ bản củ
 - left : trái >< right : phải
 - leave : rời đi >< stay : ở lại
 
-Học 40 cặp từ đối ngược với [lớp học tiếng anh giao tiếp](aroma.vn/lop-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam/) của aroma
+Học 40 cặp từ đối ngược với [lớp học tiếng anh giao tiếp](http://aroma.vn/lop-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam/) của aroma
 
 - loud : ồn ào >< quiet : yên lặng
 - north : bắc >< south : nam
