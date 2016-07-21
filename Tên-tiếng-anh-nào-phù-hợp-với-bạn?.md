@@ -1,6 +1,7 @@
 Ở các nước phát triển ngoài tên theo tiếng mẹ đẻ, người ta còn sử dụng tên tiếng anh trong công việc và trong cuộc sống hàng ngày. Và cũng theo xu thế chung của thế giới, ở nước ta hiện nay cũng dần có nhiều phụ huynh nghĩ đến tên tiếng anh cho con mình. Vậy các bạn đã biết tên tiếng anh nào hay chưa?
 
 >> [Bí mật của 12 chòm sao tiết lộ gì về tính cách chiêm tinh học của bạn](http://aroma.vn/bi-mat-ve-12-chom-sao-he-lo-gi-ve-dac-diem-tinh-cach-chiem-tinh-hoc-phan-i/)
+
 >> [35 tên tiếng anh hay cho nữ](http://aroma.vn/35-ten-tieng-anh-hay-nhat-danh-cho-nu-nam-2016/)
 
 1. Quy tắc và cách gọi tên tiếng anh
