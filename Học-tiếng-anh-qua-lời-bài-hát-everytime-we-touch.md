@@ -1,6 +1,6 @@
 Bài hát rất hay cho các cặp đôi. Bày tỏ tình yêu, sự lãng mạn, thấu hiểu đối với người mình yêu. Để học tiếng anh một cách hiệu quả, các bạn có thể tìm một vài bài hát lãng mạn phù hợp với cảm xúc của mình để học tiếng anh lời qua bài hát([http://aroma.vn/hoc-tieng-anh-qua-cac-bai-hat-tieng-anh-bat-hu-hay-nhat/](http://aroma.vn/hoc-tieng-anh-qua-cac-bai-hat-tieng-anh-bat-hu-hay-nhat/) đó. Chúc các bạn học tiếng anh ngày một thành công nhé!
 
->> [http://ebooks.edu.vn/hoc-tieng-anh-qua-bai-hat/cry-on-my-shoulder-mot-trong-nhung-bai-tieng-anh-hay-nhat-moi-thoi-dai.html](Học tiếng anh qua bài hát cry on my shoulder)
+>> [Học tiếng anh qua bài hát Cry on my shoulder](http://ebooks.edu.vn/hoc-tieng-anh-qua-bai-hat/cry-on-my-shoulder-mot-trong-nhung-bai-tieng-anh-hay-nhat-moi-thoi-dai.html)
 
 I still hear your voice when you sleep next to me
 
