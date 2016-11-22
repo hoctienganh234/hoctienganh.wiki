@@ -2,6 +2,8 @@
 Ngày nay, điện năng không thể thiếu trong sinh hoạt và cuộc sống hằng ngày của con người.Điện giúp chúng ta làm được rất nhiều việc trong nhiều lĩnh vực khác nhau, nào là nấu ăn, chiếu sáng, giải trí, làm việc, party, hội thảo...
 
 Tham khảo bài viết:  [http://aroma.vn/tieng-anh-chuyen-nganh-dien-2/](Học tiếng anh chuyên ngành điện)
+[Học tiếng anh chuyên ngành điện](http://aroma.vn/tieng-anh-chuyen-nganh-dien-2/)
+
 
 Có thể nói, điện là một tài nguyên vô cùng quan trọng đối với con người. Nhưng không phải ai cũng biết được giá trị của nguồn tài nguyên này, một số người lãng phí điện khi không sử dụng đến. Do sự phát triển nhanh chóng của các khoa học kỹ thuật, các nghành công nghiệp sử dụng điện tăng mạnh. Cùng với sự biến đổi khí hậu diễn biễn phức tạp nên nhu cầu sử dụng điện ngày càng tăng mà nguồn năng lượng để sản xuất ra điện đang dần cạn kiệt, dẫn tới việc thiếu điện do đó việc đầu tư phát triển nguồn năng lượng để sản xuất điện luôn và cần được chú trọng, đồng thời cũng có những biện pháp tuyên truyền sử dụng tiết kiệm điện để đáp ứng đủ nhu cầu sản xuất và sinh hoạt của con người.
 
