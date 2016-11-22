@@ -1,7 +1,7 @@
 
 Ngày nay, điện năng không thể thiếu trong sinh hoạt và cuộc sống hằng ngày của con người.Điện giúp chúng ta làm được rất nhiều việc trong nhiều lĩnh vực khác nhau, nào là nấu ăn, chiếu sáng, giải trí, làm việc, party, hội thảo...
 
-Tham khảo bài viết:  [http://aroma.vn/tieng-anh-chuyen-nganh-dien-2/](Học tiếng anh chuyên ngành điện)
+Tham khảo bài viết:
 [Học tiếng anh chuyên ngành điện](http://aroma.vn/tieng-anh-chuyen-nganh-dien-2/)
 
 
@@ -20,4 +20,4 @@ Nguồn điện là một tài nguyên thật quý giá các bạn nhỉ, nhờ 
 Bài báo của tôi xin được kết thúc, xin chào và hẹn gặp lại
 
 Tham khảo thêm chuyên ngành khác:
-[http://aroma.vn/tieng-anh-chuyen-nganh-co-khi/](Học tiếng anh  ngành cơ khí)
+[Học tiếng anh  ngành cơ khí](http://aroma.vn/tieng-anh-chuyen-nganh-co-khi/)
