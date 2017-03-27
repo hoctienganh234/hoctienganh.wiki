@@ -1,5 +1,6 @@
  
                 Học tiếng Anh qua nhiều thành ngữ đang trở nên phương pháp công hiệu và rất nhiều người áp dụng nó. lưu ý là nên học những thành ngữ theo đề tài bạn mới có thể có khả năng lắng nghe, ghi nhớ và thuận tiện cách dùng chúng được. Bài viết sau đây, aroma xin gửi tới anh chị những câu thành ngữ học tiếng anh liên hệ đến [màu sắc tiếng anh](http://aroma.vn/mau-sac-tieng-anh/)
+
 Black:
 – In black and white: rành mạch giống giấy màu trắng mực đen, trắng đen rõ ràng
 – Black sheep (of the family): người lạc loài
@@ -7,6 +8,7 @@ Black:
 – The black market: chợ đen
 – Black mood: tâm trạng xấu tệ (nóng giận, buồn chán)
 – A black day (for someone/sth): ngày đen tối
+
 >>> [Các màu sắc trong tiếng anh](http://aroma.vn/cac-mau-sac-trong-tieng-anh/)
 Blue:
 – lớn appear/happen out of the blue: kinh ngạc, ngoài ý muốn
@@ -53,6 +55,7 @@ White:
 – A white-collar worker/job: người đi làm văn phòng
 – A white lie: lời nói láo vô hại
 – White-livered: Nhát gan
+
 Bạn đã cảm giác thấy sự thích thú của học tốt tiếng anh qua những câu thành ngữ trung tâm anh văn Liên quan đến mùa sắc chưa? hi vọng bài viết [học tiếng anh](http://aroma.vn/) hay này sẽ phân phối thêm cho cả gia đình các tri thức bổ ích cũng như cách học hay. liên tục sưu tầm thành ngữ học tiêng anh để học nhé bạn. Chúc bạn học vui vẻ và hiệu nghiệm!
  
  
