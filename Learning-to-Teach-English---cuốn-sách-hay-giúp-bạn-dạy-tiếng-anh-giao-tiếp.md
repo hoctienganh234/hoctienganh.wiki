@@ -1,0 +1,14 @@
+Nếu bạn là một giáo viên tiếng anh mới ra trườn đang tìm kêím những cuốn sách bổ ích để nâng cao khả năng học [tiếng anh giao tiếp cơ bản](http://aroma.vn/hoc-tieng-anh-giao-tiep-co-ban-tai-aroma/). Nếu bạn thực sự muốn cuốn hút học viên của mình vào từng bài học. Nếu bạn muốn học viên của bạn sử dụng tiếng anh tốt hơn sau từng tiết học của bạn. Learning to Teach English sẽ giúp bạn làm điều này
+
+Learning to Teach English được Peter Watkins xuất bản tháng 2 năm 2005 là một cuốn sách hay giúp bạn dạy tiếng anh giao tiếp một cách cuốn hút hơn, và mang lại hiệu quả cao hơn trong giảng dạy [hoc tieng anh giao tiep cap toc](http://aroma.vn/hoc-tieng-anh-cap-toc/). Tác giả của cuốn sách này nhắm mục tiêu vào những giáo viên có rất ít hoặc những người khôgn có kinh nghiệm giảng dạy. Tuy nhiên, bản thân tôi thấy ù là giáo viên có nhiều kinh nghiệm giảng dạy cũng sẽ có thêm được rất nhiều ý tưởng mớ mẻ và hữu ích trong giảng dạy.
+
+Cuốn sách hữu ích này chứa 18 chương. Mỗi chương được chia thành ba phần chính: lý thuyết , hoạt động hoặc câu hỏi. Phần cuối cùng là một bản tóm tắt lại lời bình luận của tác giả về toàn bộ chương này, phần này cũng cung cấp các câu trả lời cho các câu hỏi hoặc các hoạt động trong toàn chương và đôi khi tác giả còn thêm nhiều thông tin hữu ích. Mỗi chương trong cuốn sách đều về một chủ đề khác nhau, nhưng chúng có thể được phân loại như sau:
+•	Chương 1 và 2 tập trung vào bản chất của ngôn ngữ, làm thế nào để học và dạy ngôn ngữ, cũng như vai trò của giáo viên và học viên.
+•	Chương 3 tập trung vào quản lý lớp học và kỷ luật; tác giả làm cho rõ ràng vấn đề chính là "Cuốn sách này được thiết kế để giúp những người muốn trở thành giáo viên tiếng Anh cho người lớn" (p. 4) và, rõ ràng, kỷ luật "thường không phải là một vấn đề với các nhóm học viên là người lớn" 
+•	Chương 4-7 phương cách  giảng dạy từ vựng, ngữ pháp và phát âm.
+•	Chương 8-11 được dành cho bốn kỹ năng: đọc, nghe, viết và nói.
+•	Chương 12 bao gồm phương pháp thúc đẩy sự lưu loát và chính xác, cũng như làm thế nào để phát triển hai kỹ năng này.
+•	Chương 13-15 tập trung vào việc sửa chữa các lỗi cơ bản của sinh viên, cá nhân và biến thể của người học (tuổi, phong cách học tập, vv).
+•	Cuối cùng, chương 16-18 : tư vấn về kế hoạch giảng dạy, giảng dạy ESOL và tầm quan trọng của sự phát triển khả năng dạy tiếng anh giao tiếp chuyên nghiệp.
+Tất cả những điều đó đã chứng minh Learning to Teach English là một sản phẩm hoàn hảo cho các giáo viên giảng dạy trong [lớp học tiếng anh giao tiếp](http://aroma.vn/lop-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam/) . Tôi đánh giá rất cao nỗ lực của tác giả khi hoàn thành cuốn sách để giúp các giáo viên tiếng Anh mới và cũng như giúp ích cho các giao viên đầy kinh nghiệm.
+Tham khảo bài viết khác liên quan: [Trường hợp nên học tiếng anh cấp tốc và cách học](http://aroma.vn/truong-hop-nen-hoc-tieng-anh-cap-toc-va-cach-hoc/)
